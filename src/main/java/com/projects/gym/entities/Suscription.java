@@ -7,7 +7,7 @@ import jakarta.persistence.*;
 public class Suscription {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Integer id;
+    private Integer id;
 
-    String name;
+    private String name;
 }

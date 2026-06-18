@@ -1,10 +1,7 @@
 package com.projects.gym.entities;
 
-
 import jakarta.persistence.*;
-import org.hibernate.annotations.Temporal;
-
-import java.util.Date;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "users")
@@ -18,5 +15,5 @@ public class User {
     @ManyToOne()
     @JoinColumn(name = "suscription_id")
     private Suscription suscription;
-    private Date created_at;
+    private LocalDateTime created_at;
 }
